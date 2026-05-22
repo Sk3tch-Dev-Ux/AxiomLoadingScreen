@@ -13,7 +13,7 @@ static bool VideoDeathScreens  = false;  // If set to true, a random game over s
 
 // Server Information 
 // (Possibly Buggy in the CUI Buttons. Not yet tested on live servers)
-static const string SERVER_IP = "127.0.0.1";
+static const string SERVER_IP = "91.229.114.40";
 static const int SERVER_PORT = 2302;
 
 // Video Settings (Change them up)

@@ -75,14 +75,16 @@ To edit in Workbench: open `Colorful-UI\Workbench\dayz.gproj`.
 
 ```powershell
 $ab  = 'C:\Program Files (x86)\Steam\steamapps\common\DayZ Tools\Bin\AddonBuilder\AddonBuilder.exe'
-$inc = "$env:USERPROFILE\.claude\skills\dayz-build-pbo\include.lst"
+$inc = 'P:\Colorful-UI\Workbench\include.lst'   # comma-separated patterns, single line, no trailing newline
 $out = 'P:\Mods\@Colorful-UI\Addons'
 
 Remove-Item -Recurse -Force 'P:\temp\Colorful-UI' -ErrorAction SilentlyContinue
 
-& $ab 'P:\Colorful-UI\GUI'     $out '-prefix=Colorful-UI\GUI'     '-temp=P:\temp\Colorful-UI\GUI'     "-include=$inc" -clear
+& $ab 'P:\Colorful-UI\GUI'     $out '-prefix=Colorful-UI\GUI'     '-temp=P:\temp\Colorful-UI\GUI'     "-include=$inc"
 & $ab 'P:\Colorful-UI\Scripts' $out '-prefix=Colorful-UI\Scripts' '-temp=P:\temp\Colorful-UI\Scripts' "-include=$inc"
 ```
+
+> **Note:** AddonBuilder's `-include` parser expects patterns separated by **commas on a single line** (e.g. `*.paa,*.gui,*.sqf,*.c,...`). Newline-separated lists hit `System.ArgumentException: Illegal characters in path`. The `-clear` flag opens the GUI instead of running headless — omit it and just delete `P:\temp\Colorful-UI` beforehand.
 
 Output:
 

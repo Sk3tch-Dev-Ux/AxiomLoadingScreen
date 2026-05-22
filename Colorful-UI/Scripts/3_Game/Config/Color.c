@@ -45,10 +45,18 @@ class UIColor
 	static int Telegram()         { return ARGB(255, 0, 136, 204); };
 	static int Mastodon()         { return ARGB(255, 99, 100, 255); };
  	
-	//Custom Colors 
+	//Custom Colors
 	static int cuiTeal()          { return ARGB(255, 102, 153, 153); };
 	static int cuiBlue()          { return ARGB(255, 1, 5, 74); };
 	static int cuiDarkBlue()      { return ARGB(155, 0, 0, 32); };
 	static int cuiSubtleRed()     { return ARGB(255, 100, 35, 35); };
 	static int cuiBrightRed()     { return ARGB(255, 152, 0, 0); };
+
+	// Axiom Theme — matched to the rust-orange + bone-white logo
+	static int axiomOrange()      { return ARGB(255, 192,  86,  39); };  // primary brand (logo triangle fill)
+	static int axiomDeepOrange()  { return ARGB(255, 138,  52,  20); };  // hover / pressed accent
+	static int axiomEmber()       { return ARGB(255, 230, 122,  58); };  // brighter highlight tone
+	static int axiomBone()        { return ARGB(255, 235, 230, 222); };  // warm off-white (logo outline)
+	static int axiomCharcoal()    { return ARGB(255,  22,  22,  26); };  // solid backdrop
+	static int axiomCharcoalSoft(){ return ARGB(180,  22,  22,  26); };  // semi-transparent backdrop
 }
